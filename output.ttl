@@ -17,6 +17,13 @@
         <http://www.w3.org/2002/07/owl#versionInfo>
                 "2024-02-16" .
 
+<http://purl.obolibrary.org/obo/fideo.owl>
+        a       <http://www.w3.org/2002/07/owl#Ontology> ;
+        <http://www.w3.org/2002/07/owl#versionIRI>
+                <http://purl.obolibrary.org/obo/fideo/releases/2023-12-18/fideo.owl> ;
+        <http://www.w3.org/2002/07/owl#versionInfo>
+                "2023-12-18" .
+
 <http://purl.obolibrary.org/obo/nbo.owl>
         a       <http://www.w3.org/2002/07/owl#Ontology> ;
         <http://www.w3.org/2002/07/owl#versionIRI>
@@ -590,7 +597,7 @@
 <http://purl.obolibrary.org/obo/cmo.owl>
         a       <http://www.w3.org/2002/07/owl#Ontology> ;
         <http://www.w3.org/2002/07/owl#versionIRI>
-                <http://purl.obolibrary.org/obo/cmo/releases/2026-11-14/cmo.owl> .
+                <http://purl.obolibrary.org/obo/cmo/releases/2026-11-28/cmo.owl> .
 
 <http://purl.obolibrary.org/obo/apollo_sv.owl>
         a       <http://www.w3.org/2002/07/owl#Ontology> ;
@@ -626,9 +633,9 @@
         <http://www.w3.org/2002/07/owl#imports>
                 <http://purl.obolibrary.org/obo/doid/obo/ext.owl> ;
         <http://www.w3.org/2002/07/owl#versionIRI>
-                <http://purl.obolibrary.org/obo/doid/releases/2026-10-29/doid.owl> ;
+                <http://purl.obolibrary.org/obo/doid/releases/2026-11-30/doid.owl> ;
         <http://www.w3.org/2002/07/owl#versionInfo>
-                "2026-10-29" .
+                "2026-11-30" .
 
 <http://purl.obolibrary.org/obo/omp.owl>
         a       <http://www.w3.org/2002/07/owl#Ontology> ;
@@ -702,9 +709,9 @@
 <http://purl.obolibrary.org/obo/apo.owl>
         a       <http://www.w3.org/2002/07/owl#Ontology> ;
         <http://www.w3.org/2002/07/owl#versionIRI>
-                <http://purl.obolibrary.org/obo/apo/releases/2026-10-30/apo.owl> ;
+                <http://purl.obolibrary.org/obo/apo/releases/2026-11-30/apo.owl> ;
         <http://www.w3.org/2002/07/owl#versionInfo>
-                "2026-10-30" .
+                "2026-11-30" .
 
 <http://purl.obolibrary.org/obo/vt.owl>
         a       <http://www.w3.org/2002/07/owl#Ontology> ;
