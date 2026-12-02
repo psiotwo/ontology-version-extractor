@@ -609,7 +609,7 @@
 <http://purl.obolibrary.org/obo/mondo.owl>
         a       <http://www.w3.org/2002/07/owl#Ontology> ;
         <http://www.w3.org/2002/07/owl#versionIRI>
-                <http://purl.obolibrary.org/obo/mondo/releases/2026-11-03/mondo.owl> .
+                <http://purl.obolibrary.org/obo/mondo/releases/2026-12-01/mondo.owl> .
 
 <http://purl.obolibrary.org/obo/colao.owl>
         a       <http://www.w3.org/2002/07/owl#Ontology> ;
@@ -903,9 +903,9 @@
 <http://purl.obolibrary.org/obo/pbpko.owl>
         a       <http://www.w3.org/2002/07/owl#Ontology> ;
         <http://www.w3.org/2002/07/owl#versionIRI>
-                <http://purl.obolibrary.org/obo/pbpko/releases/2026-07-15/pbpko.owl> ;
+                <http://purl.obolibrary.org/obo/pbpko/releases/2026-12-02/pbpko.owl> ;
         <http://www.w3.org/2002/07/owl#versionInfo>
-                "2026-07-15" .
+                "2026-12-02" .
 
 <http://purl.obolibrary.org/obo/hancestro.owl>
         a       <http://www.w3.org/2002/07/owl#Ontology> ;
