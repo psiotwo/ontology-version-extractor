@@ -339,7 +339,7 @@
 <http://purl.obolibrary.org/obo/ms.owl>
         a       <http://www.w3.org/2002/07/owl#Ontology> ;
         <http://www.w3.org/2002/07/owl#versionIRI>
-                <http://purl.obolibrary.org/obo/ms/4.2.21/ms.owl> .
+                <http://purl.obolibrary.org/obo/ms/4.2.23/ms.owl> .
 
 <http://purl.obolibrary.org/obo/maxo.owl>
         a       <http://www.w3.org/2002/07/owl#Ontology> ;
@@ -716,9 +716,9 @@
 <http://purl.obolibrary.org/obo/vt.owl>
         a       <http://www.w3.org/2002/07/owl#Ontology> ;
         <http://www.w3.org/2002/07/owl#versionIRI>
-                <http://purl.obolibrary.org/obo/vt/releases/2026-11-06/vt.owl> ;
+                <http://purl.obolibrary.org/obo/vt/releases/2026-12-11/vt.owl> ;
         <http://www.w3.org/2002/07/owl#versionInfo>
-                "2026-11-06" .
+                "2026-12-11" .
 
 <http://purl.obolibrary.org/obo/ovae.owl>
         a       <http://www.w3.org/2002/07/owl#Ontology> ;
@@ -952,9 +952,9 @@
 <http://purl.obolibrary.org/obo/fypo.owl>
         a       <http://www.w3.org/2002/07/owl#Ontology> ;
         <http://www.w3.org/2002/07/owl#versionIRI>
-                <http://purl.obolibrary.org/obo/fypo/releases/2026-12-10/fypo.owl> ;
+                <http://purl.obolibrary.org/obo/fypo/releases/2026-12-11/fypo.owl> ;
         <http://www.w3.org/2002/07/owl#versionInfo>
-                "2026-12-10" .
+                "2026-12-11" .
 
 <http://purl.obolibrary.org/obo/psdo.owl>
         a       <http://www.w3.org/2002/07/owl#Ontology> ;
